@@ -39,7 +39,8 @@ func New(ctx *httpserve.Context) (res httpserve.Response) {
 ```
 
 ## Implement `Get` handler ([24f06eb](https://github.com/vroomy-ext/hello-world/commit/24f06eb90f313d7f40fc810baf72e2b89c3e57f9))
-Now that we can insert new Entries. It's a good idea to add a Handler to retrieve those Entries
+Now that we can insert new Entries. It's a good idea to add a Handler to retrieve those Entries.
+
 ```go
 // Get is the handler for getting an Entry by ID
 func Get(ctx *httpserve.Context) (res httpserve.Response) {
@@ -63,6 +64,7 @@ func Get(ctx *httpserve.Context) (res httpserve.Response) {
 ```
 
 ## Implement `GetByUser` handler ([d6fef76](https://github.com/vroomy-ext/hello-world/commit/d6fef766c41a1d9b0894900ab0da83d45aac5831))
+In addition to getting Entries by ID, we may also need to retrieve Entries which are associated with a given User ID.
 
 ```go
 // GetByUser is the handler for getting an Entry by user ID
@@ -87,6 +89,7 @@ func GetByUser(ctx *httpserve.Context) (res httpserve.Response) {
 ```
 
 ## Implement `Update` handler ([5c276b6](https://github.com/vroomy-ext/hello-world/commit/5c276b6d3e0b7be56260a7bdc8411324e996ca2c)) ([23e8d5e](https://github.com/vroomy-ext/hello-world/commit/23e8d5e390b5eddd88611be12a9b8a69da4835bd))
+In order to update our Entries, we will have to implement an `Update` `handler`.
 
 ```go
 // Update is the handler for editing an existing Entry
@@ -118,6 +121,7 @@ func Update(ctx *httpserve.Context) (res httpserve.Response) {
 ```
 
 ## Implement `Delete` handler ([41752ff](https://github.com/vroomy-ext/hello-world/commit/41752ffaeb77b84bfed68f2517b5d09050fbccde))
+To finish our `CRUD` functionality, we need to implement `Delete`!
 
 ```go
 // Delete is the handler for removing an existing Entry
